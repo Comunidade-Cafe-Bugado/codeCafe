@@ -407,14 +407,28 @@ Edite [src/components/ide/CodeEditor.tsx](src/components/ide/CodeEditor.tsx) par
 
 ## 🤝 Contribuindo
 
-Contribuições são muito bem-vindas! Siga os passos:
+Contribuições são muito bem-vindas! Issues e pull requests são abertos por quem faz parte da organização.
 
-1. Fork o projeto
-2. Crie uma branch para sua feature (`git checkout -b feature/MinhaFeature`)
-3. Commit suas mudanças (`git commit -m 'Adiciona MinhaFeature'`)
-4. Push para a branch (`git push origin feature/MinhaFeature`)
-5. Abra um Pull Request
+| Branch | Para que serve | Como recebe mudanças |
+|---|---|---|
+| `main` | Produção | Só por PR da `develop`, com 2 aprovações |
+| `develop` | Desenvolvimento | Por PR, com 1 aprovação |
 
+1. Crie sua branch a partir da `develop`, nunca da `main`:
+   ```bash
+   git switch develop
+   git pull
+   git switch -c feat/minha-mudanca
+   ```
+2. Faça commit das mudanças (`git commit -m "feat: adiciona minha mudança"`)
+3. Envie a branch (`git push -u origin feat/minha-mudanca`)
+4. Abra um PR para a `develop`
+
+Os PRs só entram com as verificações passando e as conversas resolvidas.
+
+### Publicar em produção
+
+Um mantenedor abre um PR da `develop` para a `main`. Depois de 2 aprovações, o merge publica o site.
 ### Diretrizes
 
 - Siga o estilo de código existente
