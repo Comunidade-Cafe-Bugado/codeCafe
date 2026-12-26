@@ -196,14 +196,14 @@ export function Preview() {
 
   if (!project) {
     return (
-      <div className="flex-1 flex items-center justify-center bg-background text-muted-foreground">
+      <div className="h-full flex items-center justify-center bg-background text-muted-foreground">
         Preview aparecerá aqui
       </div>
     );
   }
 
   return (
-    <div className="flex-1 flex flex-col bg-background overflow-hidden">
+    <div className="h-full flex flex-col bg-background overflow-hidden">
       <div className="h-9 bg-sidebar border-b border-sidebar-border flex items-center justify-between px-3 shrink-0">
         <span className="text-xs text-muted-foreground font-medium">Preview</span>
         <div className="flex items-center gap-1">
@@ -257,7 +257,7 @@ export function Preview() {
           className={cn(
             "bg-background",
             deviceSize === 'desktop' 
-              ? "w-full h-full border-0" 
+              ? "block w-full h-full border-0" 
               : "border border-border rounded-md shadow-lg transition-all duration-300"
           )}
           style={deviceSize !== 'desktop' ? {
