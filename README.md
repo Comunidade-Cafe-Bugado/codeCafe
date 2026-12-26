@@ -110,7 +110,6 @@
 ### Utilidades
 
 - **[React Hook Form](https://react-hook-form.com/)** - Validação de formulários
-- **[Zod](https://zod.dev/)** - Validação de schema TypeScript-first
 - **[JSZip](https://stuk.github.io/jszip/)** - Criação de arquivos ZIP
 - **[File Saver](https://github.com/eligrey/FileSaver.js/)** - Salvamento de arquivos no navegador
 - **[date-fns](https://date-fns.org/)** - Manipulação de datas moderna
