@@ -109,7 +109,6 @@
 
 ### Utilidades
 
-- **[React Hook Form](https://react-hook-form.com/)** - Validação de formulários
 - **[JSZip](https://stuk.github.io/jszip/)** - Criação de arquivos ZIP
 - **[File Saver](https://github.com/eligrey/FileSaver.js/)** - Salvamento de arquivos no navegador
 - **[date-fns](https://date-fns.org/)** - Manipulação de datas moderna
@@ -118,7 +117,6 @@
 
 - **[React Resizable Panels](https://github.com/bvaughn/react-resizable-panels)** - Painéis redimensionáveis
 - **[Sonner](https://sonner.emilkowal.ski/)** - Notificações toast elegantes
-- **[Embla Carousel](https://www.embla-carousel.com/)** - Carrossel leve e personalizável
 
 ## 📋 Pré-requisitos
 
