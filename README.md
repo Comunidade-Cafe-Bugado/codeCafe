@@ -124,7 +124,7 @@
 
 Antes de começar, certifique-se de ter instalado:
 
-- **[Node.js](https://nodejs.org/)** (versão 22 ou superior)
+- **[Node.js](https://nodejs.org/)** (versão 22.12 ou superior)
 - **[pnpm](https://pnpm.io/)**, instalado com `npm install -g pnpm`
 
 Para verificar se está tudo instalado:
