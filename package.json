@@ -2,15 +2,16 @@
   "name": "code-cafe",
   "private": true,
   "version": "1.0.0",
+  "license": "MIT",
   "description": "Uma IDE moderna no navegador para criar, editar e testar snippets de código HTML, CSS, JavaScript e Markdown em tempo real",
   "author": "Comunidade Café Bugado",
   "homepage": "https://code.cafebugado.com.br",
   "repository": {
     "type": "git",
-    "url": "https://github.com/cafebugado/codeCafe.git"
+    "url": "https://github.com/Comunidade-Cafe-Bugado/codeCafe.git"
   },
   "bugs": {
-    "url": "https://github.com/cafebugado/codeCafe/issues"
+    "url": "https://github.com/Comunidade-Cafe-Bugado/codeCafe/issues"
   },
   "keywords": [
     "ide",
