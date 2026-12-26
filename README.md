@@ -124,14 +124,14 @@
 
 Antes de começar, certifique-se de ter instalado:
 
-- **[Node.js](https://nodejs.org/)** (versão 18 ou superior)
-- **npm** (geralmente vem com Node.js) ou **[pnpm](https://pnpm.io/)** / **[bun](https://bun.sh/)**
+- **[Node.js](https://nodejs.org/)** (versão 22 ou superior)
+- **[pnpm](https://pnpm.io/)**, instalado com `npm install -g pnpm`
 
-Para verificar se você tem o Node.js instalado:
+Para verificar se está tudo instalado:
 
 ```bash
 node --version
-npm --version
+pnpm --version
 ```
 
 ### Instalação do Node.js com nvm (Recomendado)
@@ -141,8 +141,8 @@ npm --version
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.0/install.sh | bash
 
 # Instalar Node.js
-nvm install 18
-nvm use 18
+nvm install 22
+nvm use 22
 ```
 
 ## 🚀 Instalação
@@ -150,36 +150,22 @@ nvm use 18
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/cafebugado/codeCafe.git
+git clone https://github.com/Comunidade-Cafe-Bugado/codeCafe.git
 cd codeCafe
 ```
 
 ### 2. Instale as dependências
 
-Escolha seu gerenciador de pacotes preferido:
-
 ```bash
-# Usando npm
-npm install
-
-# Usando pnpm
 pnpm install
-
-# Usando bun
-bun install
 ```
+
+Use sempre o `pnpm` neste projeto, para não criar outro arquivo de lock.
 
 ### 3. Inicie o servidor de desenvolvimento
 
 ```bash
-# Usando npm
-npm run dev
-
-# Usando pnpm
 pnpm dev
-
-# Usando bun
-bun dev
 ```
 
 ### 4. Acesse a aplicação
@@ -187,7 +173,7 @@ bun dev
 Abra seu navegador e acesse:
 
 ```
-http://localhost:5173
+http://localhost:8080
 ```
 
 ## 💡 Como Usar
@@ -297,25 +283,25 @@ Store Zustand com persistência que gerencia:
 
 ```bash
 # Desenvolvimento
-npm run dev          # Inicia servidor de desenvolvimento (http://localhost:5173)
+pnpm run dev          # Inicia servidor de desenvolvimento (http://localhost:8080)
 
 # Build
-npm run build        # Build de produção otimizado
-npm run build:dev    # Build em modo desenvolvimento
+pnpm run build        # Build de produção otimizado
+pnpm run build:dev    # Build em modo desenvolvimento
 
 # Preview
-npm run preview      # Preview do build de produção
+pnpm run preview      # Preview do build de produção
 
 # Lint
-npm run lint         # Executa ESLint para verificar código
+pnpm run lint         # Executa ESLint para verificar código
 ```
 
 ### Build de Produção
 
-O comando `npm run build` gera arquivos otimizados na pasta `dist/`:
+O comando `pnpm run build` gera arquivos otimizados na pasta `dist/`:
 
 ```bash
-npm run build
+pnpm run build
 ```
 
 Arquivos gerados:
@@ -340,7 +326,7 @@ O Code Café está hospedado na **Vercel** e disponível em:
 
 Para fazer deploy do seu próprio fork na Vercel:
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/cafebugado/codeCafe)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Comunidade-Cafe-Bugado/codeCafe)
 
 Ou via CLI:
 
@@ -370,7 +356,7 @@ netlify deploy --prod
 
 1. Build o projeto:
 ```bash
-npm run build
+pnpm run build
 ```
 
 2. Faça upload da pasta `dist/` para seu host:
@@ -438,7 +424,7 @@ Contribuições são muito bem-vindas! Siga os passos:
 
 ## 🐛 Reportar Bugs
 
-Encontrou um bug? Abra uma [issue](https://github.com/cafebugado/codeCafe/issues) com:
+Encontrou um bug? Abra uma [issue](https://github.com/Comunidade-Cafe-Bugado/codeCafe/issues) com:
 
 - Descrição clara do problema
 - Passos para reproduzir
@@ -487,6 +473,6 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 
 Desenvolvido com ☕ e ❤️ pela comunidade **[Café Bugado](https://cafebugado.com.br)**
 
-[🌐 Site](https://code.cafebugado.com.br) · [💻 GitHub](https://github.com/cafebugado/codeCafe) · [🐛 Reportar Bug](https://github.com/cafebugado/codeCafe/issues) · [👥 Comunidade](https://cafebugado.com.br)
+[🌐 Site](https://code.cafebugado.com.br) · [💻 GitHub](https://github.com/Comunidade-Cafe-Bugado/codeCafe) · [🐛 Reportar Bug](https://github.com/Comunidade-Cafe-Bugado/codeCafe/issues) · [👥 Comunidade](https://cafebugado.com.br)
 
 </div>
