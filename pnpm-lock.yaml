@@ -58,8 +58,8 @@ importers:
         specifier: ^0.462.0
         version: 0.462.0(react@18.3.1)
       marked:
-        specifier: ^17.0.1
-        version: 17.0.1
+        specifier: ^18.4.4
+        version: 18.4.4
       next-themes:
         specifier: ^0.4.6
         version: 0.4.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -1593,8 +1593,8 @@ packages:
     engines: {node: '>= 18'}
     hasBin: true
 
-  marked@17.0.1:
-    resolution: {integrity: sha512-boeBdiS0ghpWcSwoNm/jJBwdpFaMnZWRzjA6SkUMYb40SVaN1x7mmfGKp0jvexGcx+7y2La5zRZsYFZI6Qpypg==}
+  marked@18.4.4:
+    resolution: {integrity: sha512-ckL5Z3LCJOwBqkBvc8CyXeLTQEuudO3UPs7aqAt//ffRQX8vsX/T5aIHmyl4ppMXUwQbZCRzGCQVtlYRgPbGkA==}
     engines: {node: '>= 20'}
     hasBin: true
 
@@ -3359,7 +3359,7 @@ snapshots:
 
   marked@14.0.0: {}
 
-  marked@17.0.1: {}
+  marked@18.4.4: {}
 
   merge2@1.4.1: {}
 
